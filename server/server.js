@@ -18,7 +18,7 @@ const startServer = async () => {
   await connectDB();
 
   app.listen(process.env.PORT || 5000, () => {
-    console.log("Server running on port 5000");
+    console.log(`Server running on port ${process.env.PORT || 5000}`);
   });
 };
 
