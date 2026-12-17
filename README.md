@@ -1,4 +1,7 @@
 # Student Task Manager
+## Live Demo
+
+[Click here to view Student Task Manager](https://student-task-manager-black.vercel.app/)
 
 A task management web application designed to help students organize their daily activities, track deadlines, and manage their tasks efficiently.
 
